@@ -117,3 +117,8 @@ Frontend Development Project
 ## 📄 License
 
 This project was developed for educational and portfolio purposes.
+
+
+git add README.md
+git commit -m "Republish WANDERLUX website"
+git push origin main
